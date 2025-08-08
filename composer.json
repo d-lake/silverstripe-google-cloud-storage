@@ -13,7 +13,7 @@
         "php": "^8.3",
         "silverstripe/recipe-cms": "~6.0.0@stable",
         "silverstripe/vendor-plugin": "~3.0.0@stable",
-        "spatie/flysystem-google-cloud-storage": "^2.0"
+        "spatie/flysystem-google-cloud-storage": "^1.1"
     },
     "autoload": {
         "psr-4": {
